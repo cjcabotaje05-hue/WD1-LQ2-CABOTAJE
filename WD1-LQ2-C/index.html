@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Shop Page</title>
+<style>
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+  }
+  header {
+    background: url('photo-banner.jpg') no-repeat center center;
+    background-size: cover;
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+    font-size: 3em;
+    font-weight: bold;
+    text-shadow: 2px 2px 5px #000;
+  }
+  nav {
+    background-color: black; 
+    color: white;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+  }
+  nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1em;
+  }
+  nav a:hover {
+    text-decoration: underline;
+  }
+  section {
+    padding: 40px 20px;
+    max-width: 1000px;
+    margin: auto;
+  }
+
+  #shop-info h2 {
+    margin-top: 0;
+    font-size: 2em;
+  }
+  #shop-info h5 {
+    margin: 15px 0 5px 0;
+    font-weight: normal;
+    color: black;
+  }
+  #shop-info p {
+    margin: 0 0 15px 0;
+    font-size: 1em;
+  }
+  
+  #shop-gallery table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+  }
+  #shop-gallery td {
+    text-align: center;
+    padding: 15px;
+    vertical-align: top;
+    border: 1px solid black;
+  }
+  #shop-gallery img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    margin-bottom: 10px;
+  }
+  #shop-gallery h3, #shop-gallery h4 {
+    margin: 5px 0;
+  }
+  #shop-gallery h3 {
+    font-size: 1.2em;
+  }
+  #shop-gallery h4 {
+    font-size: 1em;
+    color: black;
+  }
+  #shop-gallery button {
+    margin-top: 10px;
+    padding: 8px 12px;
+    background-color: black;
+    border: none;
+    border-radius: 3px;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 1em;
+  }
+  #shop-gallery button:hover {
+    background-color: black;
+  }
+  footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 15px 10px;
+    font-size: 1em;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  1096 Clothing
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#shop-info">Shop Information</a>
+  <a href="#shop-gallery">Shop Gallery</a>
+  <a href="#footer">Footer</a>
+</nav>
+
+<section id="home">
+
+</section>
+
+<section id="shop-info">
+  <h2>1096 Clothing</h2>
+  <h5>Paras Candon City, Ilocos Sur</h5>
+  <p>Zone 6</p>
+  
+  <h5>Shop Number</h5>
+  <p>(+63) 9634008650</p>
+  
+  <h5>Shop Email Adress</h5>
+  <p>1096 Clothing@gmail.com</p>
+  
+  <h5>Office Hours / Operating Hours</h5>
+  <p>Mon - Fri: 8:00 AM - 5:00 PM<br/>Sat: 8:00 AM - 7:00 PM<br/>Sun: Closed</p>
+</section>
+
+<section id="shop-gallery">
+  <table>
+    <tr>
+      <td>
+        <img src="src/img/1096.jpg" alt="Item 1" />
+        <h3><b>Item 1</b></h3>
+        <p>1096 Grey old.</p>
+        <h4><b>$50.00</b></h4>
+        <button>Buy Now</button>
+      </td>
+      <td>
+        <img src="src/img/yellow.jpg" alt="Item 2" />
+        <h3><b>Item 2</b></h3>
+        <p>1096 Gang x Alalut.</p>
+        <h4><b>$35.00</b></h4>
+        <button>Buy Now</button>
+      </td>
+      <td>
+        <img src="src/img/black.jpg" alt="Item 3" />
+        <h3><b>Item 3</b></h3>
+        <p>1096 Black.</p>
+        <h4><b>$50.00</b></h4>
+        <button>Buy Now</button>
+      </td>
+      <td>
+        <img src="src/img/youngwise 1096.jpg" alt="Item 4" />
+        <h3><b>Item 4</b></h3>
+        <p>Youngwise 1096.</p>
+        <h4><b>$100.00</b></h4>
+        <button>Buy Now</button>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <img src="src/img/blackss.webp" alt="Item 5" />
+        <h3><b>Item 5</b></h3>
+        <p>Vintage Black.</p>
+        <h4><b>$25.00</b></h4>
+        <button>Buy Now</button>
+      </td>
+      <td>
+        <img src="src/img/polo.webp" alt="Item 6" />
+        <h3><b>Item 6</b></h3>
+        <p>Polo Vintage.</p>
+        <h4><b>$70.00</b></h4>
+        <button>Buy Now</button>
+      </td>
+      <td>
+        <img src="src/img/lacasa.webp" alt="Item 7" />
+        <h3><b>Item 7</b></h3>
+        <p>Lacasa Cash.</p>
+        <h4><b>$25.00</b></h4>
+        <button>Buy Now</button>
+      </td>
+      <td>
+        <img src="src/img/vintage tupac.webp" alt="Item 8" />
+        <h3><b>Item 8</b></h3>
+        <p>Vintage Tupac.</p>
+        <h4><b>$28.00</b></h4>
+        <button>Buy Now</button>
+      </td>
+    </tr>
+  </table>
+</section>
+
+<footer id="footer">
+  Developed by: Cabotaje, Charles Jandrie C.<br/>
+  Year and Section: 2C
+</footer>
+
+</body>
+</html>
